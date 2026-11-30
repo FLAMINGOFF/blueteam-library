@@ -20,7 +20,7 @@ references:
   - https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Asaf%20Gilboa%20-%20LSASS%20Shtinkering%20Abusing%20Windows%20Error%20Reporting%20to%20Dump%20LSASS.pdf
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_werfault_lsass_shtinkering.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_werfault_lsass_shtinkering.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

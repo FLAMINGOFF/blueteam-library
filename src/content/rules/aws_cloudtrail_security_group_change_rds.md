@@ -19,10 +19,10 @@ date: '2024-07-11'
 falsepositives:
   - Creation of a new Database that needs new security group rules
 references:
-  - https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
+  - https://web.archive.org/web/20240214032736/https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/cloud/aws/cloudtrail/aws_cloudtrail_security_group_change_rds.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_security_group_change_rds.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -36,7 +36,7 @@ description: |
     Detects changes to the security group entries for RDS databases.
     This can indicate that a misconfiguration has occurred which potentially exposes the database to the public internet, a wider audience within the VPC or that removal of valid rules has occurred which could impact the availability of the database to legitimate services and users.
 references:
-    - https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
+    - https://web.archive.org/web/20240214032736/https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
 author: jamesc-grafana
 date: 2024-07-11
 tags:

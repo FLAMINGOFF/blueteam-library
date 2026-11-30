@@ -19,11 +19,11 @@ date: '2025-10-22'
 falsepositives:
   - Unlikely
 references:
-  - https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
+  - https://web.archive.org/web/20260615052554/https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
   - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/winrs
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_winrs_local_command_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_winrs_local_command_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -37,7 +37,7 @@ description: |
     Detects the execution of Winrs.exe where it is used to execute commands locally.
     Commands executed this way are launched under Winrshost.exe and can represent proxy execution used for defense evasion or lateral movement.
 references:
-    - https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
+    - https://web.archive.org/web/20260615052554/https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
     - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/winrs
 author: Liran Ravich, Nasreddine Bencherchali
 date: 2025-10-22

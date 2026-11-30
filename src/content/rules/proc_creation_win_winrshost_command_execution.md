@@ -15,11 +15,11 @@ date: '2025-10-22'
 falsepositives:
   - Legitimate use of WinRM within the organization
 references:
-  - https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
+  - https://web.archive.org/web/20260615052554/https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
   - https://www.ired.team/offensive-security/lateral-movement/winrs-for-lateral-movement
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_winrshost_command_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_winrshost_command_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -32,7 +32,7 @@ status: experimental
 description: |
     Detects a child process spawned by 'winrshost.exe', which suggests remote command execution through Windows Remote Shell (WinRs) and may indicate potential lateral movement activity.
 references:
-    - https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
+    - https://web.archive.org/web/20260615052554/https://cardinalops.com/blog/living-off-winrm-abusing-complexity-in-remote-management/
     - https://www.ired.team/offensive-security/lateral-movement/winrs-for-lateral-movement
 author: Liran Ravich
 date: 2025-10-22

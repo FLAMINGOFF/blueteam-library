@@ -22,10 +22,10 @@ falsepositives:
 references:
   - https://redcanary.com/blog/how-one-hospital-thwarted-a-ryuk-ransomware-outbreak/
   - https://thedfirreport.com/2020/10/18/ryuk-in-5-hours/
-  - https://research.nccgroup.com/2022/08/19/back-in-black-unlocking-a-lockbit-3-0-ransomware-attack/
+  - https://www.nccgroup.com/research/back-in-black-unlocking-a-lockbit-30-ransomware-attack/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_net_groups_and_accounts_recon.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_net_groups_and_accounts_recon.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -41,7 +41,7 @@ description: |
 references:
     - https://redcanary.com/blog/how-one-hospital-thwarted-a-ryuk-ransomware-outbreak/
     - https://thedfirreport.com/2020/10/18/ryuk-in-5-hours/
-    - https://research.nccgroup.com/2022/08/19/back-in-black-unlocking-a-lockbit-3-0-ransomware-attack/
+    - https://www.nccgroup.com/research/back-in-black-unlocking-a-lockbit-30-ransomware-attack/
 author: Florian Roth (Nextron Systems), omkar72, @svch0st, Nasreddine Bencherchali (Nextron Systems)
 date: 2019-01-16
 modified: 2023-03-02

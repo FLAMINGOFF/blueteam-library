@@ -12,13 +12,14 @@ techniques:
   - T1218.010
 author: Nasreddine Bencherchali (Nextron Systems)
 date: '2022-10-31'
+modified: '2026-11-23'
 falsepositives:
   - Unknown
 references:
   - https://thedfirreport.com/2022/10/31/follina-exploit-leads-to-domain-compromise/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_regsvr32_remote_share.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_regsvr32_remote_share.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -33,6 +34,7 @@ references:
     - https://thedfirreport.com/2022/10/31/follina-exploit-leads-to-domain-compromise/
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2022-10-31
+modified: 2026-11-23
 tags:
     - attack.stealth
     - attack.t1218.010
@@ -42,7 +44,7 @@ logsource:
 detection:
     selection_img:
         - Image|endswith: '\regsvr32.exe'
-        - OriginalFileName: '\REGSVR32.EXE'
+        - OriginalFileName: 'REGSVR32.EXE'
     selection_cli:
         CommandLine|contains: ' \\\\'
     condition: all of selection_*

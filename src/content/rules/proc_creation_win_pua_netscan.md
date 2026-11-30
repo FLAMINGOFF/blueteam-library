@@ -21,12 +21,12 @@ references:
   - https://secjoes-reports.s3.eu-central-1.amazonaws.com/Sockbot%2Bin%2BGoLand.pdf
   - https://www.sentinelone.com/labs/black-basta-ransomware-attacks-deploy-custom-edr-evasion-tools-tied-to-fin7-threat-actor/
   - https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/yanluowang-ransomware-attacks-continue
-  - https://research.nccgroup.com/2022/07/13/climbing-mount-everest-black-byte-bytes-back/
+  - https://www.nccgroup.com/research/climbing-mount-everest-black-byte-bytes-back/
   - https://www.bleepingcomputer.com/news/security/microsoft-exchange-servers-hacked-to-deploy-hive-ransomware/
   - https://www.softperfect.com/products/networkscanner/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_pua_netscan.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_netscan.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -44,7 +44,7 @@ references:
     - https://secjoes-reports.s3.eu-central-1.amazonaws.com/Sockbot%2Bin%2BGoLand.pdf
     - https://www.sentinelone.com/labs/black-basta-ransomware-attacks-deploy-custom-edr-evasion-tools-tied-to-fin7-threat-actor/
     - https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/yanluowang-ransomware-attacks-continue
-    - https://research.nccgroup.com/2022/07/13/climbing-mount-everest-black-byte-bytes-back/
+    - https://www.nccgroup.com/research/climbing-mount-everest-black-byte-bytes-back/
     - https://www.bleepingcomputer.com/news/security/microsoft-exchange-servers-hacked-to-deploy-hive-ransomware/
     - https://www.softperfect.com/products/networkscanner/
 author: '@d4ns4n_ (Wuerth-Phoenix)'

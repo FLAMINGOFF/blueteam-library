@@ -21,13 +21,13 @@ modified: '2026-03-23'
 falsepositives:
   - Unlikely
 references:
-  - https://cardinalops.com/blog/the-art-of-anomaly-hunting-patterns-detection/
+  - https://web.archive.org/web/20260518091146/https://cardinalops.com/blog/the-art-of-anomaly-hunting-patterns-detection/
   - https://www.security.com/threat-intelligence/blackbyte-exbyte-ransomware
   - https://cloud.google.com/blog/topics/threat-intelligence/apt41-initiates-global-intrusion-campaign-using-multiple-exploits/
   - https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/08064518/Carbanak_APT_eng.pdf
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_svchost_uncommon_command_line_flags.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -41,7 +41,7 @@ description: |
     Detects instances of svchost.exe running with an unusual or uncommon command line parameter by excluding known legitimate or common patterns.
     This could point at a file masquerading as svchost, a process injection, or hollowing of a legitimate svchost instance.
 references:
-    - https://cardinalops.com/blog/the-art-of-anomaly-hunting-patterns-detection/
+    - https://web.archive.org/web/20260518091146/https://cardinalops.com/blog/the-art-of-anomaly-hunting-patterns-detection/
     - https://www.security.com/threat-intelligence/blackbyte-exbyte-ransomware
     - https://cloud.google.com/blog/topics/threat-intelligence/apt41-initiates-global-intrusion-campaign-using-multiple-exploits/
     - https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/08064518/Carbanak_APT_eng.pdf

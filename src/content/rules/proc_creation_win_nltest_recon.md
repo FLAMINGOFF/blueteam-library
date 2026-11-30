@@ -21,13 +21,13 @@ references:
   - https://thedfirreport.com/2021/08/16/trickbot-leads-up-to-fake-1password-installation/
   - https://thedfirreport.com/2020/10/18/ryuk-in-5-hours/
   - https://book.hacktricks.xyz/windows/basic-cmd-for-pentesters
-  - https://research.nccgroup.com/2022/08/19/back-in-black-unlocking-a-lockbit-3-0-ransomware-attack/
+  - https://www.nccgroup.com/research/back-in-black-unlocking-a-lockbit-30-ransomware-attack/
   - https://eqllib.readthedocs.io/en/latest/analytics/03e231a6-74bc-467a-acb1-e5676b0fb55e.html
   - https://redcanary.com/blog/how-one-hospital-thwarted-a-ryuk-ransomware-outbreak/
   - https://github.com/redcanaryco/atomic-red-team/blob/5360c9d9ffa3b25f6495f7a16e267b719eba2c37/atomics/T1482/T1482.md#atomic-test-2---windows---discover-domain-trusts-with-nltest
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_nltest_recon.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_nltest_recon.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -50,7 +50,7 @@ references:
     - https://thedfirreport.com/2021/08/16/trickbot-leads-up-to-fake-1password-installation/
     - https://thedfirreport.com/2020/10/18/ryuk-in-5-hours/
     - https://book.hacktricks.xyz/windows/basic-cmd-for-pentesters
-    - https://research.nccgroup.com/2022/08/19/back-in-black-unlocking-a-lockbit-3-0-ransomware-attack/
+    - https://www.nccgroup.com/research/back-in-black-unlocking-a-lockbit-30-ransomware-attack/
     - https://eqllib.readthedocs.io/en/latest/analytics/03e231a6-74bc-467a-acb1-e5676b0fb55e.html
     - https://redcanary.com/blog/how-one-hospital-thwarted-a-ryuk-ransomware-outbreak/
     - https://github.com/redcanaryco/atomic-red-team/blob/5360c9d9ffa3b25f6495f7a16e267b719eba2c37/atomics/T1482/T1482.md#atomic-test-2---windows---discover-domain-trusts-with-nltest

@@ -17,10 +17,10 @@ modified: '2025-10-07'
 falsepositives:
   - Rare legitimate installation of kernel drivers via sc.exe
 references:
-  - https://www.aon.com/cyber-solutions/aon_cyber_labs/yours-truly-signed-av-driver-weaponizing-an-antivirus-driver/
+  - https://www.levelblue.com/blogs/spiderlabs-blog/yours-truly-signed-av-driver-weaponizing-an-antivirus-driver/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_sc_new_kernel_driver.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sc_new_kernel_driver.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -32,7 +32,7 @@ id: 431a1fdb-4799-4f3b-91c3-a683b003fc49
 status: test
 description: Detects creation of a new service (kernel driver) with the type "kernel"
 references:
-    - https://www.aon.com/cyber-solutions/aon_cyber_labs/yours-truly-signed-av-driver-weaponizing-an-antivirus-driver/
+    - https://www.levelblue.com/blogs/spiderlabs-blog/yours-truly-signed-av-driver-weaponizing-an-antivirus-driver/
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2022-07-14
 modified: 2025-10-07

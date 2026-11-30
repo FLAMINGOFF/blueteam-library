@@ -21,11 +21,11 @@ falsepositives:
   - Unknown
 references:
   - https://www.uptycs.com/blog/warzonerat-can-now-evade-with-process-hollowing
-  - https://reaqta.com/2017/11/short-journey-darkvnc/
+  - https://web.archive.org/web/20220823105759/https://reaqta.com/2017/11/short-journey-darkvnc/
   - https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/yellow-liderc-ships-its-scripts-delivers-imaploader-malware.html
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_csc_susp_parent.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_csc_susp_parent.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -38,7 +38,7 @@ status: test
 description: Detects a potentially suspicious parent of "csc.exe", which could be a sign of payload delivery.
 references:
     - https://www.uptycs.com/blog/warzonerat-can-now-evade-with-process-hollowing
-    - https://reaqta.com/2017/11/short-journey-darkvnc/
+    - https://web.archive.org/web/20220823105759/https://reaqta.com/2017/11/short-journey-darkvnc/
     - https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/yellow-liderc-ships-its-scripts-delivers-imaploader-malware.html
 author: Florian Roth (Nextron Systems), Nasreddine Bencherchali (Nextron Systems), X__Junior (Nextron Systems)
 date: 2019-02-11

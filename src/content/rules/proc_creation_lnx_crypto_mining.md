@@ -16,10 +16,10 @@ modified: '2022-12-25'
 falsepositives:
   - Legitimate use of crypto miners
 references:
-  - https://www.poolwatch.io/coin/monero
+  - https://web.archive.org/web/20220816044708/https://www.poolwatch.io/coin/monero
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/linux/process_creation/proc_creation_lnx_crypto_mining.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_crypto_mining.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -31,7 +31,7 @@ id: 9069ea3c-b213-4c52-be13-86506a227ab1
 status: test
 description: Detects command line parameters or strings often used by crypto miners
 references:
-    - https://www.poolwatch.io/coin/monero
+    - https://web.archive.org/web/20220816044708/https://www.poolwatch.io/coin/monero
 author: Florian Roth (Nextron Systems)
 date: 2021-10-26
 modified: 2022-12-25

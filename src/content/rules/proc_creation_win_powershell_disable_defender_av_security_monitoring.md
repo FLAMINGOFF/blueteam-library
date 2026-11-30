@@ -18,12 +18,12 @@ falsepositives:
     Minimal, for some older versions of dev tools, such as pycharm, developers were known to sometimes disable Windows Defender to improve performance, but this generally is not considered a good
     security practice.
 references:
-  - https://research.nccgroup.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/
+  - https://www.nccgroup.com/research/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/
   - https://rvsec0n.wordpress.com/2020/01/24/malwares-that-bypass-windows-defender/
   - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1562.001/T1562.001.md
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_powershell_disable_defender_av_security_monitoring.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_disable_defender_av_security_monitoring.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -35,7 +35,7 @@ id: a7ee1722-c3c5-aeff-3212-c777e4733217
 status: test
 description: Detects attackers attempting to disable Windows Defender using Powershell
 references:
-    - https://research.nccgroup.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/
+    - https://www.nccgroup.com/research/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/
     - https://rvsec0n.wordpress.com/2020/01/24/malwares-that-bypass-windows-defender/
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1562.001/T1562.001.md
 author: 'ok @securonix invrep-de, oscd.community, frack113'

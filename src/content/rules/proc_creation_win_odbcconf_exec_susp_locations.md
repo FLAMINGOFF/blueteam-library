@@ -18,10 +18,10 @@ falsepositives:
 references:
   - https://learn.microsoft.com/en-us/sql/odbc/odbcconf-exe?view=sql-server-ver16
   - https://www.trendmicro.com/en_us/research/17/h/backdoor-carrying-emails-set-sights-on-russian-speaking-businesses.html
-  - https://securityintelligence.com/posts/raspberry-robin-worm-dridex-malware/
+  - https://web.archive.org/web/20230726152704/https://securityintelligence.com/posts/raspberry-robin-worm-dridex-malware/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_odbcconf_exec_susp_locations.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_odbcconf_exec_susp_locations.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -35,7 +35,7 @@ description: Detects execution of "odbcconf" where the path of the DLL being reg
 references:
     - https://learn.microsoft.com/en-us/sql/odbc/odbcconf-exe?view=sql-server-ver16
     - https://www.trendmicro.com/en_us/research/17/h/backdoor-carrying-emails-set-sights-on-russian-speaking-businesses.html
-    - https://securityintelligence.com/posts/raspberry-robin-worm-dridex-malware/
+    - https://web.archive.org/web/20230726152704/https://securityintelligence.com/posts/raspberry-robin-worm-dridex-malware/
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2023-05-22
 modified: 2023-05-26

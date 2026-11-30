@@ -24,10 +24,10 @@ references:
   - https://www.huntress.com/blog/attacking-mssql-servers
   - https://www.huntress.com/blog/attacking-mssql-servers-pt-ii
   - https://news.sophos.com/en-us/2024/08/07/sophos-mdr-hunt-tracks-mimic-ransomware-campaign-against-organizations-in-india/
-  - https://research.nccgroup.com/2018/03/10/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/
+  - https://www.nccgroup.com/research/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_bcp_export_data.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_bcp_export_data.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -47,7 +47,7 @@ references:
     - https://www.huntress.com/blog/attacking-mssql-servers
     - https://www.huntress.com/blog/attacking-mssql-servers-pt-ii
     - https://news.sophos.com/en-us/2024/08/07/sophos-mdr-hunt-tracks-mimic-ransomware-campaign-against-organizations-in-india/
-    - https://research.nccgroup.com/2018/03/10/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/
+    - https://www.nccgroup.com/research/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/
 author: Omar Khaled (@beacon_exe), MahirAli Khan (in/mahiralikhan), Nasreddine Bencherchali (Nextron Systems)
 date: 2024-08-20
 tags:

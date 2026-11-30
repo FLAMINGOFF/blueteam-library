@@ -18,10 +18,10 @@ falsepositives:
   - Verify whether the user identity, user agent, and/or hostname should be making changes in your environment.
   - EKS Cluster created or deleted from unfamiliar users should be investigated. If known behavior is causing false positives, it can be exempted from the rule.
 references:
-  - https://any-api.com/amazonaws_com/eks/docs/API_Description
+  - https://web.archive.org/web/20231015220234/https://any-api.com/amazonaws_com/eks/docs/API_Description
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/cloud/aws/cloudtrail/aws_eks_cluster_created_or_deleted.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_eks_cluster_created_or_deleted.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -33,7 +33,7 @@ id: 33d50d03-20ec-4b74-a74e-1e65a38af1c0
 status: test
 description: Identifies when an EKS cluster is created or deleted.
 references:
-    - https://any-api.com/amazonaws_com/eks/docs/API_Description
+    - https://web.archive.org/web/20231015220234/https://any-api.com/amazonaws_com/eks/docs/API_Description
 author: Austin Songer
 date: 2021-08-16
 modified: 2022-10-09

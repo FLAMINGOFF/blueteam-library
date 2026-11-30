@@ -12,7 +12,7 @@ techniques:
   - T1552.002
 author: Nasreddine Bencherchali (Nextron Systems)
 date: '2022-06-20'
-modified: '2025-05-22'
+modified: '2026-11-22'
 falsepositives:
   - Unknown
 references:
@@ -22,7 +22,7 @@ references:
   - https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation#inside-the-registry
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_registry_enumeration_for_credentials_cli.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_registry_enumeration_for_credentials_cli.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -45,7 +45,7 @@ references:
     - https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation#inside-the-registry
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2022-06-20
-modified: 2025-05-22
+modified: 2026-11-22
 tags:
     - attack.credential-access
     - attack.t1552.002
@@ -74,7 +74,7 @@ detection:
             - '\Software\TightVNC\Server'
             - '\Software\WOW6432Node\Radmin\v3.0\Server\Parameters\Radmin'
     filter_main_other_rule:  # matched by cc1abf27-78a3-4ac5-a51c-f3070b1d8e40
-        Image|endswith: 'reg.exe'
+        Image|endswith: '\reg.exe'
         CommandLine|contains:
             - 'export'
             - 'save'

@@ -20,14 +20,14 @@ date: '2026-05-05'
 falsepositives:
   - Unlikely
 references:
-  - https://cardinalops.com/blog/bash-and-switch-hijacking-via-windows-subsystem-for-linux/
+  - https://web.archive.org/web/20260718025639/https://cardinalops.com/blog/bash-and-switch-hijacking-via-windows-subsystem-for-linux/
   - https://blog.qualys.com/vulnerabilities-threat-research/2022/04/20/implications-of-windows-subsystem-for-linux-for-adversaries-defenders-part-2
   - https://www.bleepingcomputer.com/news/security/new-malware-uses-windows-subsystem-for-linux-for-stealthy-attacks/
   - https://thehackernews.com/2021/09/new-malware-targets-windows-subsystem.html
   - https://learn.microsoft.com/en-us/windows/wsl/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_wsl_binary_hijack_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_wsl_binary_hijack_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -43,7 +43,7 @@ description: |
     An attacker who modifies InstallLocation to a controlled path causes the stub to transparently proxy execution to a malicious payload,
     which then appears as a wsl.exe child of the legitimate System32 stub.
 references:
-    - https://cardinalops.com/blog/bash-and-switch-hijacking-via-windows-subsystem-for-linux/
+    - https://web.archive.org/web/20260718025639/https://cardinalops.com/blog/bash-and-switch-hijacking-via-windows-subsystem-for-linux/
     - https://blog.qualys.com/vulnerabilities-threat-research/2022/04/20/implications-of-windows-subsystem-for-linux-for-adversaries-defenders-part-2
     - https://www.bleepingcomputer.com/news/security/new-malware-uses-windows-subsystem-for-linux-for-stealthy-attacks/
     - https://thehackernews.com/2021/09/new-malware-targets-windows-subsystem.html

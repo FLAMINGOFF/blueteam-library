@@ -19,10 +19,10 @@ falsepositives:
   - Unknown
 references:
   - https://www.bleepingcomputer.com/news/security/microsoft-teams-stores-auth-tokens-as-cleartext-in-windows-linux-macs/
-  - https://www.vectra.ai/blogpost/undermining-microsoft-teams-security-by-mining-tokens
+  - https://web.archive.org/web/20230726144455/https://www.vectra.ai/blogpost/undermining-microsoft-teams-security-by-mining-tokens
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_teams_suspicious_command_line_cred_access.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_teams_suspicious_command_line_cred_access.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -37,7 +37,7 @@ description: |
     The database might contain authentication tokens and other sensitive information about the logged in accounts.
 references:
     - https://www.bleepingcomputer.com/news/security/microsoft-teams-stores-auth-tokens-as-cleartext-in-windows-linux-macs/
-    - https://www.vectra.ai/blogpost/undermining-microsoft-teams-security-by-mining-tokens
+    - https://web.archive.org/web/20230726144455/https://www.vectra.ai/blogpost/undermining-microsoft-teams-security-by-mining-tokens
 author: '@SerkinValery'
 date: 2022-09-16
 modified: 2023-12-18

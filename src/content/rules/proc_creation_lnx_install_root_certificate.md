@@ -16,13 +16,13 @@ modified: '2026-10-04'
 falsepositives:
   - Legitimate administration activities
 references:
-  - https://www.trendmicro.com/en_us/research/14/h/finding-holes-operation-emmental.html
+  - https://web.archive.org/web/20211206180016/https://blog.trendmicro.com/trendlabs-security-intelligence/finding-holes-operation-emmental/
   - https://www.kaspersky.com/blog/lenovo-pc-with-adware-superfish-preinstalled/
   - https://www.cisa.gov/news-events/alerts/2015/02/20/lenovo-superfish-adware-vulnerable-https-spoofing
   - https://capec.mitre.org/data/definitions/479.html
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/linux/process_creation/proc_creation_lnx_install_root_certificate.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_install_root_certificate.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -34,7 +34,7 @@ id: 78a80655-a51e-4669-bc6b-e9d206a462ee
 status: test
 description: Detects installation of new certificate on the system which attackers may use to avoid warnings when connecting to controlled web servers or C2s
 references:
-    - https://www.trendmicro.com/en_us/research/14/h/finding-holes-operation-emmental.html
+    - https://web.archive.org/web/20211206180016/https://blog.trendmicro.com/trendlabs-security-intelligence/finding-holes-operation-emmental/
     - https://www.kaspersky.com/blog/lenovo-pc-with-adware-superfish-preinstalled/
     - https://www.cisa.gov/news-events/alerts/2015/02/20/lenovo-superfish-adware-vulnerable-https-spoofing
     - https://capec.mitre.org/data/definitions/479.html

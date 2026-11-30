@@ -17,10 +17,10 @@ date: '2020-06-04'
 modified: '2023-02-21'
 falsepositives: []
 references:
-  - https://posts.specterops.io/covenant-v0-5-eee0507b85ba
+  - https://specterops.io/blog/2020/06/04/covenant-v0-5/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_hktl_covenant.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_covenant.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -32,7 +32,7 @@ id: c260b6db-48ba-4b4a-a76f-2f67644e99d2
 status: test
 description: Detects suspicious command lines used in Covenant luanchers
 references:
-    - https://posts.specterops.io/covenant-v0-5-eee0507b85ba
+    - https://specterops.io/blog/2020/06/04/covenant-v0-5/
 author: Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community
 date: 2020-06-04
 modified: 2023-02-21

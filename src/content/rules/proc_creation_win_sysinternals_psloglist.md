@@ -19,13 +19,13 @@ falsepositives:
   - Another tool that uses the command line switches of PsLogList
   - Legitimate use of PsLogList by an administrator
 references:
-  - https://research.nccgroup.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
+  - https://web.archive.org/web/20241202132129/https://research.nccgroup.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
   - https://web.archive.org/web/20220322171203/https://www.cybereason.com/blog/deadringer-exposing-chinese-threat-actors-targeting-major-telcos
   - https://github.com/3CORESec/MAL-CL/tree/master/Descriptors/Sysinternals/PsLogList
   - https://twitter.com/EricaZelic/status/1614075109827874817
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_sysinternals_psloglist.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_sysinternals_psloglist.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -37,7 +37,7 @@ id: aae1243f-d8af-40d8-ab20-33fc6d0c55bc
 status: test
 description: Detects usage of the PsLogList utility to dump event log in order to extract admin accounts and perform account discovery or delete events logs
 references:
-    - https://research.nccgroup.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
+    - https://web.archive.org/web/20241202132129/https://research.nccgroup.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
     - https://web.archive.org/web/20220322171203/https://www.cybereason.com/blog/deadringer-exposing-chinese-threat-actors-targeting-major-telcos
     - https://github.com/3CORESec/MAL-CL/tree/master/Descriptors/Sysinternals/PsLogList
     - https://twitter.com/EricaZelic/status/1614075109827874817

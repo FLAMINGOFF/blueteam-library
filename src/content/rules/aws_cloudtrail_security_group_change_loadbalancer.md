@@ -20,10 +20,10 @@ falsepositives:
   - Repurposing of an ELB or ALB to serve a different or additional application
   - Changes to security groups to allow for new services to be deployed
 references:
-  - https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
+  - https://web.archive.org/web/20240214032736/https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/cloud/aws/cloudtrail/aws_cloudtrail_security_group_change_loadbalancer.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_cloudtrail_security_group_change_loadbalancer.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -37,7 +37,7 @@ description: |
     Detects changes to the security groups associated with an Elastic Load Balancer (ELB) or Application Load Balancer (ALB).
     This can indicate that a misconfiguration allowing more traffic into the system than required, or could indicate that an attacker is attempting to enable new connections into a VPC or subnet controlled by the account.
 references:
-    - https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
+    - https://web.archive.org/web/20240214032736/https://www.gorillastack.com/blog/real-time-events/important-aws-cloudtrail-security-events-tracking/
 author: jamesc-grafana
 date: 2024-07-11
 tags:

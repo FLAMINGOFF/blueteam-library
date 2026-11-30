@@ -1,6 +1,6 @@
 ---
 title: PUA - Nmap/Zenmap Execution
-summary: Detects usage of namp/zenmap. Adversaries may attempt to get a listing of services running on remote hosts, including those that may be vulnerable to remote software exploitation
+summary: Detects usage of nmap/zenmap. Adversaries may attempt to get a listing of services running on remote hosts, including those that may be vulnerable to remote software exploitation
 sigma_id: f6ecd1cf-19b8-4488-97f6-00f0924991a3
 status: test
 level: medium
@@ -12,7 +12,7 @@ techniques:
   - T1046
 author: frack113
 date: '2021-12-10'
-modified: '2023-12-11'
+modified: '2026-11-28'
 falsepositives:
   - Legitimate administrator activity
 references:
@@ -20,7 +20,7 @@ references:
   - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1046/T1046.md#atomic-test-3---port-scan-nmap-for-windows
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_pua_nmap_zenmap.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_nmap_zenmap.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -30,13 +30,13 @@ format: Sigma
 title: PUA - Nmap/Zenmap Execution
 id: f6ecd1cf-19b8-4488-97f6-00f0924991a3
 status: test
-description: Detects usage of namp/zenmap. Adversaries may attempt to get a listing of services running on remote hosts, including those that may be vulnerable to remote software exploitation
+description: Detects usage of nmap/zenmap. Adversaries may attempt to get a listing of services running on remote hosts, including those that may be vulnerable to remote software exploitation
 references:
     - https://nmap.org/
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1046/T1046.md#atomic-test-3---port-scan-nmap-for-windows
 author: frack113
 date: 2021-12-10
-modified: 2023-12-11
+modified: 2026-11-28
 tags:
     - attack.discovery
     - attack.t1046
@@ -47,10 +47,10 @@ detection:
     selection:
         - Image|endswith:
               - '\nmap.exe'
-              - '\zennmap.exe'
+              - '\zenmap.exe'
         - OriginalFileName:
               - 'nmap.exe'
-              - 'zennmap.exe'
+              - 'zenmap.exe'
     condition: selection
 falsepositives:
     - Legitimate administrator activity

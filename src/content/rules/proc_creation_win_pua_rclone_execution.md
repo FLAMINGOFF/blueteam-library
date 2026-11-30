@@ -16,14 +16,14 @@ modified: '2023-03-05'
 falsepositives:
   - Unknown
 references:
-  - https://research.nccgroup.com/2021/05/27/detecting-rclone-an-effective-tool-for-exfiltration/
+  - https://www.nccgroup.com/research/detecting-rclone-an-effective-tool-for-exfiltration/
   - https://thedfirreport.com/2021/03/29/sodinokibi-aka-revil-ransomware
   - https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a
   - https://labs.sentinelone.com/egregor-raas-continues-the-chaos-with-cobalt-strike-and-rclone
   - https://www.splunk.com/en_us/blog/security/darkside-ransomware-splunk-threat-update-and-detections.html
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_pua_rclone_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_pua_rclone_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -40,7 +40,7 @@ related:
 status: test
 description: Detects execution of RClone utility for exfiltration as used by various ransomwares strains like REvil, Conti, FiveHands, etc
 references:
-    - https://research.nccgroup.com/2021/05/27/detecting-rclone-an-effective-tool-for-exfiltration/
+    - https://www.nccgroup.com/research/detecting-rclone-an-effective-tool-for-exfiltration/
     - https://thedfirreport.com/2021/03/29/sodinokibi-aka-revil-ransomware
     - https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a
     - https://labs.sentinelone.com/egregor-raas-continues-the-chaos-with-cobalt-strike-and-rclone

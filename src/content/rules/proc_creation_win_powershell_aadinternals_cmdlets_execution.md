@@ -19,11 +19,11 @@ modified: '2025-02-06'
 falsepositives:
   - Legitimate use of the library for administrative activity
 references:
-  - https://o365blog.com/aadinternals/
+  - https://aadinternals.com/aadinternals/
   - https://github.com/Gerenios/AADInternals
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_powershell_aadinternals_cmdlets_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_aadinternals_cmdlets_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -38,7 +38,7 @@ related:
 status: test
 description: Detects ADDInternals Cmdlet execution. A tool for administering Azure AD and Office 365. Which can be abused by threat actors to attack Azure AD or Office 365.
 references:
-    - https://o365blog.com/aadinternals/
+    - https://aadinternals.com/aadinternals/
     - https://github.com/Gerenios/AADInternals
 author: Austin Songer (@austinsonger), Nasreddine Bencherchali (Nextron Systems), Swachchhanda Shrawan Poudel (Nextron Systems)
 date: 2022-12-23

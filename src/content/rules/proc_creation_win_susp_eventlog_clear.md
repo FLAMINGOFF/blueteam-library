@@ -24,14 +24,14 @@ references:
   - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.001/T1070.001.md
   - https://eqllib.readthedocs.io/en/latest/analytics/5b223758-07d6-4100-9e11-238cfdd0fe97.html
   - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil
-  - https://gist.github.com/fovtran/ac0624983c7722e80a8f5a4babb170ee
+  - https://web.archive.org/web/20250714165310/https://gist.github.com/fovtran/ac0624983c7722e80a8f5a4babb170ee
   - https://jdhnet.wordpress.com/2017/12/19/changing-the-location-of-the-windows-event-logs/
   - https://www.linkedin.com/posts/huntress-labs_when-a-sketchy-incident-hits-your-network-activity-7304940371078238208-Th_l/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAJTlRcB28IaUtg03HUU-IdliwzoAL1flGc
   - https://stackoverflow.com/questions/66011412/how-to-clear-a-event-log-in-powershell-7
   - https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.eventing.reader.eventlogsession.clearlog?view=windowsdesktop-9.0&viewFallbackFrom=dotnet-plat-ext-5.0#System_Diagnostics_Eventing_Reader_EventLogSession_ClearLog_System_String_
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_eventlog_clear.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -48,7 +48,7 @@ references:
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.001/T1070.001.md
     - https://eqllib.readthedocs.io/en/latest/analytics/5b223758-07d6-4100-9e11-238cfdd0fe97.html
     - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil
-    - https://gist.github.com/fovtran/ac0624983c7722e80a8f5a4babb170ee
+    - https://web.archive.org/web/20250714165310/https://gist.github.com/fovtran/ac0624983c7722e80a8f5a4babb170ee
     - https://jdhnet.wordpress.com/2017/12/19/changing-the-location-of-the-windows-event-logs/
     - https://www.linkedin.com/posts/huntress-labs_when-a-sketchy-incident-hits-your-network-activity-7304940371078238208-Th_l/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAJTlRcB28IaUtg03HUU-IdliwzoAL1flGc
     - https://stackoverflow.com/questions/66011412/how-to-clear-a-event-log-in-powershell-7

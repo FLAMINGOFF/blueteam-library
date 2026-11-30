@@ -18,10 +18,10 @@ falsepositives:
   - Unknown
 references:
   - https://github.com/hackvens/CoercedPotato
-  - https://blog.hackvens.fr/articles/CoercedPotato.html
+  - https://web.archive.org/web/20260225122355/https://blog.hackvens.fr/articles/CoercedPotato.html
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_hktl_coercedpotato.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_hktl_coercedpotato.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -34,7 +34,7 @@ status: test
 description: Detects the use of CoercedPotato, a tool for privilege escalation
 references:
     - https://github.com/hackvens/CoercedPotato
-    - https://blog.hackvens.fr/articles/CoercedPotato.html
+    - https://web.archive.org/web/20260225122355/https://blog.hackvens.fr/articles/CoercedPotato.html
 author: Florian Roth (Nextron Systems)
 date: 2023-10-11
 modified: 2024-11-23

@@ -21,11 +21,11 @@ falsepositives:
 references:
   - https://speakerdeck.com/heirhabarov/hunting-for-powershell-abuse?slide=65
   - https://redcanary.com/blog/yellow-cockatoo/
-  - https://zero2auto.com/2020/05/19/netwalker-re/
+  - https://web.archive.org/web/20230528204156/https://zero2auto.com/2020/05/19/netwalker-re/
   - https://web.archive.org/web/20230304082026/https://mez0.cc/posts/cobaltstrike-powershell-exec/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/698f0912f571d5fac3bf8c51f5421139834a011c/rules/windows/process_creation/proc_creation_win_powershell_xor_commandline.yml
+  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_powershell_xor_commandline.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -42,7 +42,7 @@ description: Detects presence of a potentially xor encoded powershell command
 references:
     - https://speakerdeck.com/heirhabarov/hunting-for-powershell-abuse?slide=65
     - https://redcanary.com/blog/yellow-cockatoo/
-    - https://zero2auto.com/2020/05/19/netwalker-re/
+    - https://web.archive.org/web/20230528204156/https://zero2auto.com/2020/05/19/netwalker-re/
     - https://web.archive.org/web/20230304082026/https://mez0.cc/posts/cobaltstrike-powershell-exec/
 author: Sami Ruohonen, Harish Segar, Tim Shelton, Teymur Kheirkhabarov, Vasiliy Burov, oscd.community, Nasreddine Bencherchali
 date: 2018-09-05
