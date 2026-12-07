@@ -21,7 +21,7 @@ references:
   - https://support.kaspersky.com/KES4Linux/12.0.0/en-US/197929.htm
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_av_kaspersky_av_disabled.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/linux/process_creation/proc_creation_lnx_av_kaspersky_av_disabled.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

@@ -20,7 +20,7 @@ references:
   - https://web.archive.org/web/20190508165435/https://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-RAT-and-Staging-Report.pdf
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_netsh_fw_add_rule.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_netsh_fw_add_rule.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

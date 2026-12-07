@@ -20,7 +20,7 @@ references:
   - https://twitter.com/timbmsft/status/900724491076214784
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_access/proc_access_win_svchost_susp_access_request.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_access/proc_access_win_svchost_susp_access_request.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

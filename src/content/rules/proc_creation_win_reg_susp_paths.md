@@ -23,7 +23,7 @@ references:
   - https://www.absolomb.com/2018-01-26-Windows-Privilege-Escalation-Guide/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_reg_susp_paths.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_reg_susp_paths.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

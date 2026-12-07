@@ -15,7 +15,7 @@ techniques:
   - T1087.001
 author: Alejandro Ortuno, oscd.community, CheraghiMilad
 date: '2020-10-08'
-modified: '2026-11-03'
+modified: '2026-12-01'
 falsepositives:
   - Legitimate administration activities
 references:
@@ -26,7 +26,7 @@ references:
   - https://linux.die.net/man/1/finger
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_local_account.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/linux/process_creation/proc_creation_lnx_local_account.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -48,7 +48,7 @@ references:
     - https://linux.die.net/man/1/finger
 author: Alejandro Ortuno, oscd.community, CheraghiMilad
 date: 2020-10-08
-modified: 2026-11-03
+modified: 2026-12-01
 tags:
     - attack.discovery
     - attack.t1087.001
@@ -77,6 +77,8 @@ detection:
             - '/tail'
             - '/vi'
             - '/vim'
+            - '/vim.basic'
+            - '/vim.tiny'
         CommandLine|contains:
             - '/etc/passwd'
             - '/etc/shadow'
@@ -98,6 +100,7 @@ detection:
             - '/finger'
             - '/users'
             - '/w'
+            - '/w.procps'
             - '/who'
     selection_ypcat:
         Image|endswith: '/ypcat'

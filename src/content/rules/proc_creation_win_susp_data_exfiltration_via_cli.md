@@ -12,14 +12,14 @@ techniques:
   - T1059.001
 author: Nasreddine Bencherchali (Nextron Systems)
 date: '2022-08-02'
-modified: '2025-10-19'
+modified: '2026-12-01'
 falsepositives:
   - Unlikely
 references:
   - https://www.sentinelone.com/blog/living-off-windows-defender-lockbit-ransomware-sideloads-cobalt-strike-through-microsoft-security-tool/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -34,7 +34,7 @@ references:
     - https://www.sentinelone.com/blog/living-off-windows-defender-lockbit-ransomware-sideloads-cobalt-strike-through-microsoft-security-tool/
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2022-08-02
-modified: 2025-10-19
+modified: 2026-12-01
 tags:
     - attack.execution
     - attack.t1059.001
@@ -73,7 +73,7 @@ detection:
             - '--post-data'
             - '--post-file'
     payloads:
-        - CommandLine|re:
+        - CommandLine|re|i:
               - 'net\s+view'
               - 'sc\s+query'
         - CommandLine|contains:

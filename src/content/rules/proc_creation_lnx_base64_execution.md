@@ -12,7 +12,7 @@ techniques:
   - T1140
 author: pH-T (Nextron Systems)
 date: '2022-07-26'
-modified: '2023-06-16'
+modified: '2026-12-01'
 falsepositives:
   - Legitimate administration activities
 references:
@@ -20,7 +20,7 @@ references:
   - https://www.mandiant.com/resources/blog/barracuda-esg-exploited-globally
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_base64_execution.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/linux/process_creation/proc_creation_lnx_base64_execution.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -36,7 +36,7 @@ references:
     - https://www.mandiant.com/resources/blog/barracuda-esg-exploited-globally
 author: pH-T (Nextron Systems)
 date: 2022-07-26
-modified: 2023-06-16
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1140
@@ -48,15 +48,27 @@ detection:
         CommandLine|contains: 'base64 '
     selection_exec:
         - CommandLine|contains:
+              - '| "/bin/bash'
+              - '| "/bin/sh'
+              - '| /bin/bash'
+              - '| /bin/sh'
               - '| bash '
               - '| sh '
+              - '|"/bin/bash'
+              - '|"/bin/sh'
+              - '|/bin/bash'
+              - '|/bin/sh'
               - '|bash '
               - '|sh '
         - CommandLine|endswith:
               - ' |sh'
               - '| bash'
+              - '| bash"'
               - '| sh'
+              - '| sh"'
               - '|bash'
+              - '|bash"'
+              - '|sh"'
     condition: all of selection_*
 falsepositives:
     - Legitimate administration activities

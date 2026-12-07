@@ -16,7 +16,7 @@ techniques:
   - T1027
 author: Florian Roth (Nextron Systems), David ANDRE (additional keywords)
 date: '2021-12-20'
-modified: '2025-10-19'
+modified: '2026-12-01'
 falsepositives:
   - Administrative activity
   - Scripts and administrative tools used in the monitored environment
@@ -26,7 +26,7 @@ references:
   - https://tools.thehacker.recipes/mimikatz/modules
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -42,7 +42,7 @@ references:
     - https://tools.thehacker.recipes/mimikatz/modules
 author: Florian Roth (Nextron Systems), David ANDRE (additional keywords)
 date: 2021-12-20
-modified: 2025-10-19
+modified: 2026-12-01
 tags:
     - attack.credential-access
     - attack.privilege-escalation
@@ -70,7 +70,7 @@ detection:
               - '\mshta.exe'
               - '\ping.exe'
               - '\wscript.exe'
-        - CommandLine|re: 'net\s+user\s+'
+        - CommandLine|re|i: 'net\s+user\s+'
         - CommandLine|contains:
               # - 'sc stop ' # stops a system service # causes FPs
               - ' -NoP '  # Often used in malicious PowerShell commands

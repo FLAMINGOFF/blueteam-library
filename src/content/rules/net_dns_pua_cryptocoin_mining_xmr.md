@@ -20,7 +20,7 @@ references:
   - https://www.nextron-systems.com/2021/10/24/monero-mining-pool-fqdns/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/network/dns/net_dns_pua_cryptocoin_mining_xmr.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/network/dns/net_dns_pua_cryptocoin_mining_xmr.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

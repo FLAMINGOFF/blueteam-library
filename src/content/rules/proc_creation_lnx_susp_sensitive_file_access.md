@@ -15,14 +15,14 @@ techniques:
   - T1565.001
 author: '@d4ns4n_ (Wuerth-Phoenix)'
 date: '2023-05-30'
-modified: '2026-03-18'
+modified: '2026-12-01'
 falsepositives:
   - Some false positives are to be expected on user or administrator machines. Apply additional filters as needed.
 references:
   - https://learn.microsoft.com/en-us/azure/defender-for-cloud/file-integrity-monitoring-overview#which-files-should-i-monitor
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_sensitive_file_access.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/linux/process_creation/proc_creation_lnx_susp_sensitive_file_access.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -40,7 +40,7 @@ references:
     - https://learn.microsoft.com/en-us/azure/defender-for-cloud/file-integrity-monitoring-overview#which-files-should-i-monitor
 author: '@d4ns4n_ (Wuerth-Phoenix)'
 date: 2023-05-30
-modified: 2026-03-18
+modified: 2026-12-01
 tags:
     - attack.impact
     - attack.t1565.001
@@ -64,6 +64,8 @@ detection:
             - '/sed'
             - '/vi'
             - '/vim'
+            - '/vim.basic'
+            - '/vim.tiny'
     selection_paths:
         CommandLine|contains:
             - '/bin/login'

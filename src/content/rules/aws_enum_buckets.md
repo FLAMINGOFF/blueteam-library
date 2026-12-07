@@ -22,7 +22,7 @@ references:
   - https://securitycafe.ro/2022/12/14/aws-enumeration-part-ii-practical-enumeration/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/cloud/aws/cloudtrail/aws_enum_buckets.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/cloud/aws/cloudtrail/aws_enum_buckets.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

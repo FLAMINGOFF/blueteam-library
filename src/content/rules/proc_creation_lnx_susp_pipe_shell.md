@@ -12,14 +12,14 @@ techniques:
   - T1140
 author: Florian Roth (Nextron Systems)
 date: '2022-03-14'
-modified: '2022-07-26'
+modified: '2026-12-01'
 falsepositives:
   - Legitimate software that uses these patterns
 references:
   - Internal Research
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/linux/process_creation/proc_creation_lnx_susp_pipe_shell.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/linux/process_creation/proc_creation_lnx_susp_pipe_shell.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -34,7 +34,7 @@ references:
     - Internal Research
 author: Florian Roth (Nextron Systems)
 date: 2022-03-14
-modified: 2022-07-26
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1140
@@ -44,19 +44,33 @@ logsource:
 detection:
     selection:
         CommandLine|startswith:
-            - 'sh -c '
+            - '/bin/bash -c '
+            - '/bin/sh -c '
             - 'bash -c '
+            - 'sh -c '
     selection_exec:
         - CommandLine|contains:
+              - '| "/bin/bash'
+              - '| "/bin/sh'
+              - '| /bin/bash'
+              - '| /bin/sh'
               - '| bash '
               - '| sh '
+              - '|"/bin/bash'
+              - '|"/bin/sh'
+              - '|/bin/bash'
+              - '|/bin/sh'
               - '|bash '
               - '|sh '
         - CommandLine|endswith:
-              - '| bash'
-              - '| sh'
-              - '|bash'
               - ' |sh'
+              - '| bash'
+              - '| bash"'
+              - '| sh'
+              - '| sh"'
+              - '|bash'
+              - '|bash"'
+              - '|sh"'
     condition: all of selection*
 falsepositives:
     - Legitimate software that uses these patterns

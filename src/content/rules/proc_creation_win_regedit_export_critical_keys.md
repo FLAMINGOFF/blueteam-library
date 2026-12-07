@@ -13,7 +13,7 @@ techniques:
   - T1012
 author: Oddvar Moe, Sander Wiebing, oscd.community
 date: '2020-10-12'
-modified: '2024-03-13'
+modified: '2026-12-01'
 falsepositives:
   - Dumping hives for legitimate purpouse i.e. backup or forensic investigation
 references:
@@ -21,7 +21,7 @@ references:
   - https://gist.github.com/api0cradle/cdd2d0d0ec9abb686f0e89306e277b8f
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_regedit_export_critical_keys.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_regedit_export_critical_keys.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -40,7 +40,7 @@ references:
     - https://gist.github.com/api0cradle/cdd2d0d0ec9abb686f0e89306e277b8f
 author: Oddvar Moe, Sander Wiebing, oscd.community
 date: 2020-10-12
-modified: 2024-03-13
+modified: 2026-12-01
 tags:
     - attack.exfiltration
     - attack.discovery
@@ -60,9 +60,18 @@ detection:
             - 'hkey_local_machine'
     selection_cli_3:
         CommandLine|endswith:
-            - '\system'
             - '\sam'
+            - '\sam '
+            - '\sam"'
+            - '\sam" '
             - '\security'
+            - '\security '
+            - '\security"'
+            - '\security" '
+            - '\system'
+            - '\system '
+            - '\system"'
+            - '\system" '
     condition: all of selection_*
 falsepositives:
     - Dumping hives for legitimate purpouse i.e. backup or forensic investigation

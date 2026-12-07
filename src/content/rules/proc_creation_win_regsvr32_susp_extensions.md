@@ -12,7 +12,7 @@ techniques:
   - T1218.010
 author: Florian Roth (Nextron Systems), frack113
 date: '2021-11-29'
-modified: '2025-08-27'
+modified: '2026-12-01'
 falsepositives:
   - Unlikely
 references:
@@ -22,7 +22,7 @@ references:
   - https://harfanglab.io/insidethelab/uac-0057-pressure-ukraine-poland/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_regsvr32_susp_extensions.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_regsvr32_susp_extensions.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -43,7 +43,7 @@ references:
     - https://harfanglab.io/insidethelab/uac-0057-pressure-ukraine-poland/
 author: Florian Roth (Nextron Systems), frack113
 date: 2021-11-29
-modified: 2025-08-27
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1218.010
@@ -59,26 +59,89 @@ detection:
             # Add more image extensions
             # https://twitter.com/Max_Mal_/status/1542461200797163522/photo/3
             - '.bin'
+            - '.bin '
+            - '.bin"'
+            - '.bin" '
             - '.bmp'
+            - '.bmp '
+            - '.bmp"'
+            - '.bmp" '
             - '.cr2'
+            - '.cr2 '
+            - '.cr2"'
+            - '.cr2" '
             - '.dat'
+            - '.dat '
+            - '.dat"'
+            - '.dat" '
             - '.eps'
+            - '.eps '
+            - '.eps"'
+            - '.eps" '
             - '.gif'
+            - '.gif '
+            - '.gif"'
+            - '.gif" '
             - '.ico'
+            - '.ico '
+            - '.ico"'
+            - '.ico" '
             - '.jpeg'
+            - '.jpeg '
+            - '.jpeg"'
+            - '.jpeg" '
             - '.jpg'
+            - '.jpg '
+            - '.jpg"'
+            - '.jpg" '
             - '.log'
+            - '.log '
+            - '.log"'
+            - '.log" '
             - '.nef'
+            - '.nef '
+            - '.nef"'
+            - '.nef" '
             - '.orf'
+            - '.orf '
+            - '.orf"'
+            - '.orf" '
             - '.png'
+            - '.png '
+            - '.png"'
+            - '.png" '
             - '.raw'
+            - '.raw '
+            - '.raw"'
+            - '.raw" '
             - '.rtf'
+            - '.rtf '
+            - '.rtf"'
+            - '.rtf" '
             - '.sr2'
+            - '.sr2 '
+            - '.sr2"'
+            - '.sr2" '
             - '.temp'
+            - '.temp '
+            - '.temp"'
+            - '.temp" '
             - '.tif'
+            - '.tif '
+            - '.tif"'
+            - '.tif" '
             - '.tiff'
+            - '.tiff '
+            - '.tiff"'
+            - '.tiff" '
             - '.tmp'
+            - '.tmp '
+            - '.tmp"'
+            - '.tmp" '
             - '.txt'
+            - '.txt '
+            - '.txt"'
+            - '.txt" '
     condition: all of selection_*
 falsepositives:
     - Unlikely

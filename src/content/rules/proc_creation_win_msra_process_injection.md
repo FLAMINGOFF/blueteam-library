@@ -15,7 +15,7 @@ techniques:
   - T1055
 author: Alexander McDonald
 date: '2022-06-24'
-modified: '2023-02-03'
+modified: '2026-12-01'
 falsepositives:
   - Legitimate use of Msra.exe
 references:
@@ -23,7 +23,7 @@ references:
   - https://www.fortinet.com/content/dam/fortinet/assets/analyst-reports/ar-qakbot.pdf
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_msra_process_injection.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_msra_process_injection.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -39,7 +39,7 @@ references:
     - https://www.fortinet.com/content/dam/fortinet/assets/analyst-reports/ar-qakbot.pdf
 author: Alexander McDonald
 date: 2022-06-24
-modified: 2023-02-03
+modified: 2026-12-01
 tags:
     - attack.privilege-escalation
     - attack.stealth
@@ -50,7 +50,11 @@ logsource:
 detection:
     selection:
         ParentImage|endswith: '\msra.exe'
-        ParentCommandLine|endswith: 'msra.exe'
+        ParentCommandLine|endswith:
+            - 'msra.exe'
+            - 'msra.exe '
+            - 'msra.exe"'
+            - 'msra.exe" '
         Image|endswith:
             - '\arp.exe'
             - '\cmd.exe'

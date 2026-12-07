@@ -16,14 +16,14 @@ techniques:
   - T1546
 author: Kyaw Min Thein, Furkan Caliskan (@caliskanfurkan_)
 date: '2020-06-22'
-modified: '2023-10-11'
+modified: '2026-12-01'
 falsepositives:
   - Unknown
 references:
   - https://ired.team/offensive-security/code-execution/code-execution-through-control-panel-add-ins
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_control_panel_item.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_control_panel_item.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -38,7 +38,7 @@ references:
     - https://ired.team/offensive-security/code-execution/code-execution-through-control-panel-add-ins
 author: Kyaw Min Thein, Furkan Caliskan (@caliskanfurkan_)
 date: 2020-06-22
-modified: 2023-10-11
+modified: 2026-12-01
 tags:
     - attack.privilege-escalation
     - attack.execution
@@ -58,7 +58,11 @@ detection:
             - 'add'
             - 'CurrentVersion\Control Panel\CPLs'
     selection_cpl:
-        CommandLine|endswith: '.cpl'
+        CommandLine|endswith:
+            - '.cpl'
+            - '.cpl '
+            - '.cpl"'
+            - '.cpl" '
     filter_cpl_sys:
         CommandLine|contains:
             - '\System32\'

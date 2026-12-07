@@ -18,7 +18,7 @@ techniques:
   - T1218.011
 author: Oleg Kolesnikov @securonix invrep_de, oscd.community, Florian Roth (Nextron Systems), Christian Burkard (Nextron Systems)
 date: '2020-10-23'
-modified: '2024-08-15'
+modified: '2026-12-01'
 falsepositives:
   - Unlikely
 references:
@@ -31,7 +31,7 @@ references:
   - https://learn.microsoft.com/en-us/dotnet/framework/tools/regsvcs-exe-net-services-installation-tool
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -58,7 +58,7 @@ references:
     - https://learn.microsoft.com/en-us/dotnet/framework/tools/regsvcs-exe-net-services-installation-tool
 author: Oleg Kolesnikov @securonix invrep_de, oscd.community, Florian Roth (Nextron Systems), Christian Burkard (Nextron Systems)
 date: 2020-10-23
-modified: 2024-08-15
+modified: 2026-12-01
 tags:
     - attack.stealth
     - attack.t1218.011
@@ -68,23 +68,47 @@ logsource:
 detection:
     selection_werfault:
         Image|endswith: '\WerFault.exe'
-        CommandLine|endswith: 'WerFault.exe'
+        CommandLine|endswith:
+            - 'WerFault.exe'
+            - 'WerFault.exe '
+            - 'WerFault.exe"'
+            - 'WerFault.exe" '
     selection_rundll32:
         Image|endswith: '\rundll32.exe'
-        CommandLine|endswith: 'rundll32.exe'
+        CommandLine|endswith:
+            - 'rundll32.exe'
+            - 'rundll32.exe '
+            - 'rundll32.exe"'
+            - 'rundll32.exe" '
     selection_regsvcs:
         Image|endswith: '\regsvcs.exe'
-        CommandLine|endswith: 'regsvcs.exe'
+        CommandLine|endswith:
+            - 'regsvcs.exe'
+            - 'regsvcs.exe '
+            - 'regsvcs.exe"'
+            - 'regsvcs.exe" '
     selection_regasm:
         Image|endswith: '\regasm.exe'
-        CommandLine|endswith: 'regasm.exe'
+        CommandLine|endswith:
+            - 'regasm.exe'
+            - 'regasm.exe '
+            - 'regasm.exe"'
+            - 'regasm.exe" '
     selection_regsvr32:
         Image|endswith: '\regsvr32.exe'
-        CommandLine|endswith: 'regsvr32.exe'
+        CommandLine|endswith:
+            - 'regsvr32.exe'
+            - 'regsvr32.exe '
+            - 'regsvr32.exe"'
+            - 'regsvr32.exe" '
     filter_optional_edge_update:
         ParentImage|contains: '\AppData\Local\Microsoft\EdgeUpdate\Install\{'
         Image|endswith: '\rundll32.exe'
-        CommandLine|endswith: 'rundll32.exe'
+        CommandLine|endswith:
+            - 'rundll32.exe'
+            - 'rundll32.exe '
+            - 'rundll32.exe"'
+            - 'rundll32.exe" '
     filter_optional_chromium_installer:
         # As reported in https://github.com/SigmaHQ/sigma/issues/4570 and others
         ParentImage|contains:
@@ -93,7 +117,11 @@ detection:
         ParentImage|endswith: '\Installer\setup.exe'
         ParentCommandLine|contains: '--uninstall '
         Image|endswith: '\rundll32.exe'
-        CommandLine|endswith: 'rundll32.exe'
+        CommandLine|endswith:
+            - 'rundll32.exe'
+            - 'rundll32.exe '
+            - 'rundll32.exe"'
+            - 'rundll32.exe" '
     condition: 1 of selection_* and not 1 of filter_optional_*
 falsepositives:
     - Unlikely

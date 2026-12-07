@@ -11,7 +11,7 @@ tactics:
 techniques: []
 author: Nasreddine Bencherchali (Nextron Systems)
 date: '2023-05-05'
-modified: '2026-03-29'
+modified: '2026-12-01'
 falsepositives:
   - Unknown
 references:
@@ -19,7 +19,7 @@ references:
   - https://github.com/WithSecureLabs/iocs/blob/344203de742bb7e68bd56618f66d34be95a9f9fc/FIN7VEEAM/iocs.csv
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_curl_download_susp_file_sharing_domains.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_curl_download_susp_file_sharing_domains.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -58,7 +58,7 @@ references:
     - https://github.com/WithSecureLabs/iocs/blob/344203de742bb7e68bd56618f66d34be95a9f9fc/FIN7VEEAM/iocs.csv
 author: Nasreddine Bencherchali (Nextron Systems)
 date: 2023-05-05
-modified: 2026-03-29
+modified: 2026-12-01
 tags:
     - attack.execution
 logsource:
@@ -116,35 +116,65 @@ detection:
     selection_ext:
         CommandLine|endswith:
             - ".ps1"
+            - '.ps1 '
             - ".ps1'"
+            - '.ps1'' '
             - '.ps1"'
+            - '.ps1" '
             - ".dat"
+            - '.dat '
             - ".dat'"
+            - '.dat'' '
             - '.dat"'
+            - '.dat" '
             - ".msi"
+            - '.msi '
             - ".msi'"
+            - '.msi'' '
             - '.msi"'
+            - '.msi" '
             - ".bat"
+            - '.bat '
             - ".bat'"
+            - '.bat'' '
             - '.bat"'
+            - '.bat" '
             - ".exe"
+            - '.exe '
             - ".exe'"
+            - '.exe'' '
             - '.exe"'
+            - '.exe" '
             - ".vbs"
+            - '.vbs '
             - ".vbs'"
+            - '.vbs'' '
             - '.vbs"'
+            - '.vbs" '
             - ".vbe"
+            - '.vbe '
             - ".vbe'"
+            - '.vbe'' '
             - '.vbe"'
+            - '.vbe" '
             - ".hta"
+            - '.hta '
             - ".hta'"
+            - '.hta'' '
             - '.hta"'
+            - '.hta" '
             - ".dll"
+            - '.dll '
             - ".dll'"
+            - '.dll'' '
             - '.dll"'
+            - '.dll" '
             - ".psm1"
+            - '.psm1 '
             - ".psm1'"
+            - '.psm1'' '
             - '.psm1"'
+            - '.psm1" '
     condition: all of selection_*
 falsepositives:
     - Unknown

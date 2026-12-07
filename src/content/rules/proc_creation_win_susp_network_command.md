@@ -12,14 +12,14 @@ techniques:
   - T1016
 author: frack113, Christopher Peacock '@securepeacock', SCYTHE '@scythe_io'
 date: '2021-12-07'
-modified: '2025-10-19'
+modified: '2026-12-01'
 falsepositives:
   - Administrator, hotline ask to user
 references:
   - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1016/T1016.md#atomic-test-1---system-network-configuration-discovery-on-windows
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/ddf1d4f87fd283513ac1dbf7e178c8a4064047df/rules/windows/process_creation/proc_creation_win_susp_network_command.yml
+  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_susp_network_command.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
@@ -34,7 +34,7 @@ references:
     - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1016/T1016.md#atomic-test-1---system-network-configuration-discovery-on-windows
 author: frack113, Christopher Peacock '@securepeacock', SCYTHE '@scythe_io'
 date: 2021-12-07
-modified: 2025-10-19
+modified: 2026-12-01
 tags:
     - attack.discovery
     - attack.t1016
@@ -43,7 +43,7 @@ logsource:
     product: windows
 detection:
     selection:
-        CommandLine|re:
+        CommandLine|re|i:
             - 'ipconfig\s+/all'
             - 'netsh\s+interface show interface'
             - 'arp\s+-a'
