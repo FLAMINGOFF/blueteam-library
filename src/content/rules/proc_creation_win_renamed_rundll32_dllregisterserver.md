@@ -19,7 +19,7 @@ references:
   - https://app.any.run/tasks/f74c5157-8508-4ac6-9805-d63fe7b0d399/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_creation/proc_creation_win_renamed_rundll32_dllregisterserver.yml
+  url: https://github.com/SigmaHQ/sigma/blob/97a340da810a1dc0a0f937caf462c912a9923528/rules/windows/process_creation/proc_creation_win_renamed_rundll32_dllregisterserver.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma

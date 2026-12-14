@@ -20,7 +20,7 @@ references:
   - https://modexp.wordpress.com/2019/08/30/minidumpwritedump-via-com-services-dll/
 source:
   name: SigmaHQ
-  url: https://github.com/SigmaHQ/sigma/blob/76e3698604b4a183c12c8f358bd106b099cc4fda/rules/windows/process_access/proc_access_win_lsass_dump_comsvcs_dll.yml
+  url: https://github.com/SigmaHQ/sigma/blob/97a340da810a1dc0a0f937caf462c912a9923528/rules/windows/process_access/proc_access_win_lsass_dump_comsvcs_dll.yml
   license: DRL-1.1
   license_url: https://github.com/SigmaHQ/Detection-Rule-License
 format: Sigma
